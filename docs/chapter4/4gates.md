@@ -163,7 +163,7 @@ You can verify the behavior of an **XOR gate** circuit element in the live circu
 
 ## NAND Gate
 
-NAND gate, a combination of an AND gate and a NOT gate connected together in series, produces the inverted output of an AND gate––produces a LOW output when all the inputs are HIGH. Refer Table 4.29.
+NAND gate, a combination of an AND gate and a NOT gate connected together in series, produces the inverted output of an AND gate––produces a LOW output when all the inputs are HIGH. Refer Table 4.29.  
 
 Table 4.29: Two-input NAND gate truth table
 
